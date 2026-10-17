@@ -13,3 +13,6 @@ alias vi="nvim"
 
 #GIT
 alias .fls="git --git-dir=$HOME/.files/ --work-tree=$HOME"
+alias .flsa=".fls add"
+alias .flsc=".fls commit -m"
+alias .flsp=".fls push -u origin main"
