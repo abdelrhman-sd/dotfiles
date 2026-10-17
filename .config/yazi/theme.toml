@@ -1,0 +1,218 @@
+# REMOVED the [flavor] block to fix the "No such file or directory" error.
+# Yazi will now safely apply these monochrome rules over the system defaults.
+
+# [status]
+# progress_label = { fg = "white", bg = "black", bold = true }
+# progress_normal = { fg = "black", bg = "gray" }
+# progress_error = { fg = "black", bg = "red" }
+#
+# [manager]
+# cwd = { fg = "white", bg = "black" }
+# hovered = { fg = "black", bg = "white", bold = true }
+# find_keyword = { fg = "black", bg = "white" }
+# find_value = { fg = "white", bg = "black" }
+#
+# [select]
+# active = { fg = "black", bg = "white", bold = true }
+# inactive = { fg = "white", bg = "black" }
+#
+# [input]
+# border = { fg = "gray" }
+# title = { fg = "white" }
+# value = { fg = "white", bg = "black" }
+# selected = { fg = "black", bg = "white" }
+#
+# [completion]
+# border = { fg = "gray" }
+# active = { fg = "black", bg = "white", bold = true }
+# inactive = { fg = "white", bg = "black" }
+# icon = { fg = "white" }
+#
+# [help]
+# on = { fg = "white", bold = true }
+# run = { fg = "gray" }
+# desc = { fg = "white" }
+# hovered = { fg = "black", bg = "white", bold = true }
+# footer = { fg = "gray" }
+#
+# [icon]
+# # Blanking out default specific extension databases
+# globs = []
+# dirs  = []
+# files = []
+# exts  = []
+#
+# # Overwriting the main conds array directly
+# conds = [
+#   { if = "dir",  text = "  ", fg = "#b9bdc2" },
+#   { if = "!dir", text = "  ", fg = "#b9bdc2" }
+# ]
+
+
+
+# ─────────────────────────────────────────────
+# MONOCHROME — minimal, sharp, editorial
+# ─────────────────────────────────────────────
+
+[flavor]
+dark = ""
+light = ""
+
+[app]
+overall = { bg = "#0A0A0A" }
+
+[mgr]
+cwd = { fg = "#F5F5F5", bold = true }
+
+find_keyword = { fg = "#0A0A0A", bg = "#E5E5E5", bold = true }
+find_position = { fg = "#A3A3A3", italic = true }
+
+symlink_target = { fg = "#737373", italic = true }
+
+marker_copied = { fg = "#FFFFFF", bg = "#FFFFFF" }
+marker_cut = { fg = "#737373", bg = "#737373" }
+marker_marked = { fg = "#D4D4D4", bg = "#D4D4D4" }
+marker_selected = { fg = "#FFFFFF", bg = "#FFFFFF" }
+
+count_copied = { fg = "#0A0A0A", bg = "#E5E5E5", bold = true }
+count_cut = { fg = "#FFFFFF", bg = "#404040", bold = true }
+count_selected = { fg = "#0A0A0A", bg = "#FFFFFF", bold = true }
+
+border_symbol = "│"
+border_style = { fg = "#262626" }
+
+[indicator]
+padding = { open = " ", close = " " }
+
+[mode]
+normal_main = { fg = "#0A0A0A", bg = "#E5E5E5", bold = true }
+normal_alt = { fg = "#A3A3A3", bg = "#171717" }
+select_main = { fg = "#0A0A0A", bg = "#D4D4D4", bold = true }
+select_alt = { fg = "#A3A3A3", bg = "#171717" }
+unset_main = { fg = "#0A0A0A", bg = "#737373", bold = true }
+unset_alt = { fg = "#A3A3A3", bg = "#171717" }
+
+[status]
+overall = { fg = "#A3A3A3", bg = "#0A0A0A" }
+
+sep_left = { open = "", close = " " }
+sep_right = { open = " ", close = "" }
+
+perm_type = { fg = "#E5E5E5" }
+perm_read = { fg = "#A3A3A3" }
+perm_write = { fg = "#D4D4D4" }
+perm_exec = { fg = "#FFFFFF", bold = true }
+perm_sep = { fg = "#404040" }
+
+progress_label = { fg = "#E5E5E5", bold = true }
+progress_normal = { fg = "#A3A3A3", bg = "#262626" }
+progress_error = { fg = "#FFFFFF", bg = "#404040" }
+
+[which]
+cols = 3
+mask = { bg = "#171717" }
+cand = { fg = "#FFFFFF", bold = true }
+rest = { fg = "#A3A3A3" }
+desc = { fg = "#737373" }
+separator = "  "
+separator_style = { fg = "#404040" }
+
+[confirm]
+border = { fg = "#404040" }
+title = { fg = "#FFFFFF", bold = true }
+body = { fg = "#D4D4D4" }
+list = { fg = "#A3A3A3" }
+btn_yes = { fg = "#0A0A0A", bg = "#E5E5E5", bold = true }
+btn_no = { fg = "#D4D4D4", bg = "#262626" }
+btn_labels = ["Y", "N"]
+
+[spot]
+border = { fg = "#404040" }
+title = { fg = "#FFFFFF", bold = true }
+tbl_col = { fg = "#E5E5E5", bold = true }
+tbl_cell = { fg = "#A3A3A3" }
+
+[notify]
+title_info = { fg = "#E5E5E5", bold = true }
+title_warn = { fg = "#A3A3A3", bold = true }
+title_error = { fg = "#FFFFFF", bold = true }
+
+[pick]
+border = { fg = "#404040" }
+active = { fg = "#FFFFFF", bold = true }
+inactive = { fg = "#737373" }
+
+[input]
+border = { fg = "#404040" }
+title = { fg = "#E5E5E5", bold = true }
+value = { fg = "#FFFFFF" }
+selected = { fg = "#0A0A0A", bg = "#D4D4D4" }
+
+[cmp]
+border = { fg = "#404040" }
+active = { fg = "#FFFFFF", bg = "#262626", bold = true }
+inactive = { fg = "#A3A3A3" }
+
+icon_file = ""
+icon_folder = ""
+icon_command = ""
+
+[tasks]
+border = { fg = "#404040" }
+title = { fg = "#E5E5E5", bold = true }
+hovered = { fg = "#FFFFFF", bg = "#262626" }
+
+[help]
+border = { fg = "#404040" }
+on = { fg = "#FFFFFF", bold = true }
+run = { fg = "#A3A3A3" }
+hovered = { fg = "#FFFFFF", bg = "#262626" }
+footer = { fg = "#737373" }
+
+[filetype]
+rules = [
+  { url = "*/", fg = "#E5E5E5" },
+  { mime = "image/*", fg = "#D4D4D4" },
+  { mime = "video/*", fg = "#A3A3A3" },
+  { mime = "audio/*", fg = "#A3A3A3" },
+  { mime = "application/*", fg = "#D4D4D4" },
+  { url = "*", is = "exec", fg = "#FFFFFF", bold = true },
+  { url = "*", is = "link", fg = "#A3A3A3", italic = true },
+  { url = "*", is = "orphan", fg = "#737373", crossed = true },
+]
+    
+[icon]
+# Directories
+dirs = [
+  { name = "*/", text = " ", fg = "#E5E5E5" },
+]
+
+# Default file icons
+files = [
+  { name = "*", text = " ", fg = "#A3A3A3" },
+]
+
+# File extensions
+exts = [
+  { name = "toml", text = " ", fg = "#D4D4D4" },
+  { name = "md", text = " ", fg = "#E5E5E5" },
+  { name = "txt", text = " ", fg = "#A3A3A3" },
+  { name = "json", text = " ", fg = "#D4D4D4" },
+  { name = "yaml", text = " ", fg = "#A3A3A3" },
+  { name = "yml", text = " ", fg = "#A3A3A3" },
+  { name = "rs", text = " ", fg = "#E5E5E5" },
+  { name = "py", text = " ", fg = "#D4D4D4" },
+  { name = "js", text = " ", fg = "#D4D4D4" },
+  { name = "ts", text = " ", fg = "#D4D4D4" },
+  { name = "html", text = " ", fg = "#A3A3A3" },
+  { name = "css", text = " ", fg = "#A3A3A3" },
+  { name = "png", text = " ", fg = "#737373" },
+  { name = "jpg", text = " ", fg = "#737373" },
+  { name = "jpeg", text = " ", fg = "#737373" },
+  { name = "svg", text = " ", fg = "#D4D4D4" },
+  { name = "mp4", text = " ", fg = "#737373" },
+  { name = "mp3", text = " ", fg = "#737373" },
+]
+
+# Conditional icons
+conds = []

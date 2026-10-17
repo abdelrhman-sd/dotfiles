@@ -1,0 +1,66 @@
+
+* {
+    background-image: none;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window {
+    background-color: rgba(10, 10, 12, 0.82);
+}
+
+button {
+    color: #e8e8ec;
+    background-color: rgba(27, 27, 32, 0.94);
+
+    border: 1px solid #38383f;
+    border-radius: 22px;
+
+    margin: 10px;
+    padding: 18px;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24%;
+
+    transition: background-color 180ms ease,
+                border-color 180ms ease;
+}
+
+button:hover,
+button:focus {
+    color: #ffffff;
+    background-color: #34343c;
+    border-color: #a6a6b0;
+    outline: none;
+}
+
+button:active {
+    background-color: #45454f;
+    border-color: #ffffff;
+}
+
+/* Keep the default icon assets */
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"));
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"));
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"));
+}
+
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"));
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"));
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"));
+}
