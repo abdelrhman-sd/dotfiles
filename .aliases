@@ -1,0 +1,15 @@
+
+#XBPS
+alias i="sudo xbps-install -Sy"
+alias s="sudo xbps-install -S"
+alias r="sudo xbps-remove -R"
+alias u="sudo xbps-install -Syu"
+alias q="sudo xbps-query -Rs"
+alias qi="sudo xbps-query -l"
+# alias qs="sudo xbps-query"
+
+#NVIM
+alias vi="nvim"
+
+#GIT
+alias .fls="git --git-dir=$HOME/.files/ --work-tree=$HOME"
