@@ -1,18 +1,37 @@
 
+#General
+alias ls="ls --color=auto"
+alias ll="ls -lah"
+alias la="ls -A"
+alias grep="grep --color=auto"
+alias ..="cd .."
+alias ...="cd ../.."
+
 #XBPS
-alias i="sudo xbps-install -Sy"
+i() { sudo xbps-install -y "$@" && syncpkg; }
+r() { sudo xbps-remove -R "$@" && syncpkg; }
 alias s="sudo xbps-install -S"
-alias r="sudo xbps-remove -R"
-alias u="sudo xbps-install -Syu"
-alias q="sudo xbps-query -Rs"
-alias qi="sudo xbps-query -l"
-# alias qs="sudo xbps-query"
+alias u="sudo xbps-install -Su"
+alias q="xbps-query -Rs"
+alias ql="xbps-query -l"
+alias qi="sudo xbps-query"
 
 #NVIM
 alias vi="nvim"
+export EDITOR=nvim
 
-#GIT
+#Git
+alias gst='git status'
+alias gtp='git push'
+alias gcm='git commit -m'
+alias gca='git commit -am'
+alias gtpl='git pull'
+alias gtpo='git push origin'
+alias gplo='git pull origin'
+
+#DOTFILES
 alias .fls="git --git-dir=$HOME/.files/ --work-tree=$HOME"
 alias .flsa=".fls add"
 alias .flsc=".fls commit -m"
-alias .flsp=".fls push -u origin main"
+alias .flsp=".fls push"
+alias .flss=".fls status"
