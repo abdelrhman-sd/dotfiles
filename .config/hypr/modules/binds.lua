@@ -153,3 +153,6 @@ hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qs -p ~/.config/quickshell/b
 
 -- SCREEN LOCK
 hl.bind("CTRL + " .. " + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mainMod .. " + C", function()
+	hl.config({ cursor = { hide_on_key_press = true } })
+end)
