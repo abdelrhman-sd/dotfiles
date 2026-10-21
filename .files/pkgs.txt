@@ -78,6 +78,7 @@ ranger
 resvg
 rofi
 rust
+shellcheck
 slurp
 swaybg
 taskwarrior-tui

@@ -151,8 +151,11 @@ end)
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("qs -p ~/.config/quickshell/bar/shell.qml ipc call panel toggle"))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qs -p ~/.config/quickshell/bar/shell.qml ipc call bar toggle"))
 
--- SCREEN LOCK
+-- SCREEN LOC-
 hl.bind("CTRL + " .. " + SHIFT + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + C", function()
 	hl.config({ cursor = { hide_on_key_press = true } })
 end)
+
+hl.bind(mainMod .. " + comma", hl.dsp.focus({ workspace = "-1" }))
+hl.bind(mainMod .. " + period", hl.dsp.focus({ workspace = "+1" }))
