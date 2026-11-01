@@ -11,7 +11,7 @@ alias ...="cd ../.."
 i() { sudo xbps-install -y "$@" && syncpkg; }
 r() { sudo xbps-remove -R "$@" && syncpkg; }
 alias s="sudo xbps-install -S"
-alias u="sudo xbps-install -Su"
+alias u="sudo xbps-install -Syu"
 alias q="xbps-query -Rs"
 alias ql="xbps-query -l"
 alias qi="sudo xbps-query"

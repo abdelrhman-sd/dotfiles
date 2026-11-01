@@ -111,7 +111,7 @@ hl.bind(
 )
 
 -- Waypaper
-hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("pick-wallpaper"))
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("qs -p ~/.config/quickshell/hyprquickpapaer"))
 
 -- Select theme (custom script from your old setup)
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("select-theme"))

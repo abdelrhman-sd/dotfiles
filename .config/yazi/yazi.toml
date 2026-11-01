@@ -1,13 +1,16 @@
 [opener]
 play = [
-  { run = 'mpv --vo=tct "$1"', block = true, desc = "mpv (terminal)" }
+  { run = 'vlc %s', orphan = true, desc = "VLC" },
+  { run = 'mpv %s', orphan = true, desc = "mpv (window)" },
+  { run = 'mpv --fs %s', block = true, desc = "mpv (fullscreen)" },
 ]
+
 pdf-terminal = [
-  { run = 'zathura "%s" & disown', desc = "Zathura", block = true, for = "unix" }
+  { run = 'zathura %s', orphan = true, desc = "Zathura" },
 ]
 
 [open]
 prepend_rules = [
   { mime = "video/*", use = "play" },
-  { mime = "application/pdf", use = "pdf-terminal" }
+  { mime = "application/pdf", use = "pdf-terminal" },
 ]
